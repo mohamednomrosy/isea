@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/home.html" },
+    { "source": "/dashboard", "destination": "/dashboard.html" },
+    { "source": "/services", "destination": "/home.html" },
+    { "source": "/about", "destination": "/home.html" },
+    { "source": "/contact", "destination": "/home.html" },
+    { "source": "/category/:id", "destination": "/home.html" }
+  ]
+}
